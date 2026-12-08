@@ -23,11 +23,11 @@ Userscript (Tampermonkey) that localizes the Vercel dashboard into Simplified or
 | 类型 | Tampermonkey 用户脚本（userscript） |
 | 用途 | 将 vercel.com 与 Vercel 控制台界面实时本地化为简体 / 繁体中文 |
 | 支持语言 | 简体中文（默认）、繁體中文、English |
-| 词典规模 | 1526 条词条 + 52 条动态规则，19 个词典子模块 |
+| 词典规模 | 1529 条词条 + 52 条动态规则，19 个词典子模块 |
 | 运行方式 | 纯前端 DOM 改写，`@grant none`，无外部依赖、无网络请求 |
 | 是否可逆 | 是，关闭开关或切回 English 即逐字还原 |
 | 许可证 | MIT |
-| 版本 | 0.29.2（权威来源为仓库根目录 `VERSION`） |
+| 版本 | 0.29.3（权威来源为仓库根目录 `VERSION`） |
 | 维护者 | sutchan |
 
 ## 文档导航
